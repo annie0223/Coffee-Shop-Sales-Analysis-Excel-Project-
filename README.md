@@ -5,10 +5,12 @@ Interactive Excel dashboard analyzing coffee shop sales across cities, categorie
 
 - [Introduction](#introduction)
 - [Objectives](#objectives)
-- [Data Collection](#data-collection)
-- [Dashboard](#dashboard)
-- [Key Findings](#key-findings)
+- [Data & Methodology](#Data&Methodology)
+- [Dashboard Overview](#dashboardoverview)
+- [Key Findings](#keyfindings)
 - [Recommendations](#recommendations)
+- [Conclusion](#conclusion)
+
 # Introduction
 <img width="947" height="499" alt="image" src="https://github.com/user-attachments/assets/e7f96b1f-fb46-4eb9-bca7-89da0072c310" />
 
@@ -32,7 +34,7 @@ The dataset consists of transactional sales records with the following key field
 -	Transaction Count
 -	Date (Day, Month, Year)
 
-# Approach:
+## Approach:
 -	Data cleaning and structuring in Excel
 -	Aggregation using Pivot Tables
 -	Visualization using Pivot Charts
